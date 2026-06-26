@@ -1,0 +1,94 @@
+.card {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 12px;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.card:hover { border-color: var(--border2); }
+.selected {
+  border: 1.5px solid var(--purple);
+  box-shadow: 0 0 0 3px rgba(124, 114, 216, 0.15);
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  color: var(--text3);
+  font-size: 18px;
+  line-height: 1;
+  padding: 0 4px;
+  cursor: pointer;
+  transition: color 0.1s;
+}
+.deleteBtn:hover { color: var(--red); }
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.sprite {
+  width: 44px;
+  height: 44px;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+}
+
+.displayName {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding-right: 20px;
+}
+
+.meta {
+  font-size: 11px;
+  color: var(--text2);
+  margin-top: 2px;
+}
+
+.bars { margin-top: 8px; }
+
+.barRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.barLabel {
+  width: 28px;
+  font-size: 10px;
+  color: var(--text3);
+  flex-shrink: 0;
+}
+
+.barBg {
+  flex: 1;
+  height: 4px;
+  background: var(--bg2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.25s;
+}
+
+.barVal {
+  font-size: 10px;
+  color: var(--text3);
+  width: 24px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
